@@ -3,11 +3,13 @@
 **OpenESS**   is a network-capable sound server libary mainly for embedded systems and
 other operatins systems. OpenESS is free and open-source software, and is licensed under the terms of the GNU Lesser General Public License.
 
-# 1.0 Generel information about Open Embedded Sound System
-  * Contributing to OpenESS
-  * Release History
+#### PlatformIO
+
+# 1.0 Generel informations
+  * Setting Up Development Environment
+    - [PlatformIO](started_platformio.md)
   ## 1.1 channel
-  *  [ess_channel] [https://github.com/RoseLeBlood/openess/wiki/ess_channel.md]
+  *  ess_channel
   *  ess_input_channel
   *  ess_output_channel
 
