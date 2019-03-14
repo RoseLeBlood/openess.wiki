@@ -5,15 +5,15 @@ other operatins systems. OpenESS is free and open-source software, and is licens
 
 # 1.0 Generel information about Open Embedded Sound System
   ## 1.1 channel
-      - ess_channel
-      - ess_input_channel
-      - ess_output_channel
+      - 1.1.1 [ess_channel] https://github.com/RoseLeBlood/openess/wike/ess_channel.md
+      - 1.1.2 ess_input_channel
+      - 1.1.3 ess_output_channel
 
   ## 1.2 Basic module
-      - ess_module
-      - ess_input_module
-      - ess_output_module
-      - ess_inout_module
+      - 1.2.1 ess_module
+      - 1.2.2 ess_input_module
+      - 1.2.3 ess_output_module
+      - 1.2.4 ess_inout_module
 
 
 # 2.0 Network System
