@@ -19,7 +19,7 @@ basic constructor with no parameters
 name param [in] human readelble name for the channel
 type param [in] type of the channel - input or output
 ```
-* ess_channel(std::string name, ess_channel_t type);
+* ess_channel(std::string name, [ess_channel_t](ess_channel_t) type);
 
 ***
 ```
@@ -27,7 +27,7 @@ type param [in] type of the channel - input or output
  type param [in] type of the channel
  channel param [in] which channel 
 ```
-* ess_channel(std::string name, ess_channel_t type, [ess_audio_channel](ess_audio_channel_t) channel);
+* ess_channel(std::string name, [ess_channel_t](ess_channel_t) type, [ess_audio_channel_t](ess_audio_channel_t) channel);
 
 ***
 ## public functions
@@ -44,7 +44,7 @@ return the using channel
 get the type of the channel
 return the type of the channel
 ```
-* ess_channel_t get_type();
+* [ess_channel_t](ess_channel_t) get_type();
 
 ***
 ```
@@ -101,7 +101,7 @@ channel param [in]  id  the new channel
 set the type of this channel
 name param [in] the new type of this channel
 ```
-* void set_type(const ess_channel_t type);
+* void set_type(const [ess_channel_t](ess_channel_t) type);
 
 ***
 ## protected member
@@ -116,7 +116,7 @@ the channel id
 ```
 the channel type
 ```
-* ess_channel_t m_eType;
+* [ess_channel_t](ess_channel_t) m_eType;
 
 
 ***
