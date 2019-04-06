@@ -10,7 +10,8 @@ The class is abstract you muss override the functions read
 ## constructor
 
 ```
-basic constructor with no parameters
+basic constructor with no parameters 
+set ess_object name to "ess_channel"
 ```
 * ess_channel();
 
@@ -18,6 +19,8 @@ basic constructor with no parameters
 ```
 name param [in] human readelble name for the channel
 type param [in] type of the channel - input or output
+
+set ess_object name to name
 ```
 * ess_channel(std::string name, [ess_channel_t](ess_channel_t) type);
 
