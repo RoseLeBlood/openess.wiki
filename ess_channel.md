@@ -27,7 +27,7 @@ type param [in] type of the channel - input or output
  type param [in] type of the channel
  channel param [in] which channel 
 ```
-* ess_channel(std::string name, ess_channel_t type, ess_audio_channel channel);
+* ess_channel(std::string name, ess_channel_t type, [ess_audio_channel](ess_audio_channel_t) channel);
 
 ***
 ## public functions
@@ -36,7 +36,7 @@ type param [in] type of the channel - input or output
 get the using channel (id)
 return the using channel
 ```
-* ess_audio_channel get_channel();
+* [ess_audio_channel](ess_audio_channel_t) get_channel();
 
 ***
 
@@ -93,7 +93,7 @@ return the channel string
 set the channel id
 channel param [in]  id  the new channel
 ```
-* void set_channel(const ess_audio_channel channel);
+* void set_channel(const [ess_audio_channel](ess_audio_channel_t) channel);
 
 ***
 
@@ -109,7 +109,7 @@ name param [in] the new type of this channel
 ```
 the channel id 
 ```
-* ess_audio_channel m_iChannel;
+* [ess_audio_channel](ess_audio_channel_t) m_iChannel;
 
 ***
 
