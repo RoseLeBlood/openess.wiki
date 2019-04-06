@@ -1,6 +1,6 @@
 # OpenESS Channel 
 
-### class ess_channel : ess_object
+### class ess_channel : [ess_object](ess_object)
 
 all openess modules have n inputs channels or / and n outputs channels
 You can connect a input channel with a output channel. 
