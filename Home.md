@@ -8,7 +8,7 @@ other operatins systems. OpenESS is free and open-source software, and is licens
     - [PlatformIO](started_platformio)
   ### 1.1 channel
   *  [ess_channel](ess_channel)
-  *  ess_input_channel
+  *  [ess_input_channel](ess_input_channel)
   *  ess_output_channel
 
   ### 1.2 Basic module
