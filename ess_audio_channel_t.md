@@ -1,6 +1,6 @@
 # OpenESS ess_audio_channel_t
 
-### enum ess_audio_channel_t 
+### typedef enum ess_audio_channel { ... } ess_audio_channel_t 
 
 The internal channel ids for internal priority on the read from left to last 
 
