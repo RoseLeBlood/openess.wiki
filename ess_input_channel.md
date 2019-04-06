@@ -38,10 +38,23 @@ set ess_channel type to ESS_CHANNEL_INPUT
 
 ## public functions
 ```
+connect a output channel with this input channel
 
+channel the channel to connect
+return ESS_OK on no errors
+return !ESS_OK a error
 ```
-* ess_error_t connect(ess_output_channel* channel) ;
+* [ess_error_t](ess_error_t) connect([ess_output_channel*](ess_output_channel) channel) ;
 ***
+```
+read from the the output channel
+
+buffer param [out] the pointer to write the data to
+offset param [in] the readed offset
+size param [in] length of the buffer
+
+return the readed size - error <0
+```
 * virtual unsigned int read(int32_t* buffer, unsigned int offset, unsigned int size) ;
 ***
 ```
@@ -51,8 +64,15 @@ return true when the channel connected
 * bool is_connected();
 ***
 ```
-
+channel name and other informations to string
+return the channel string
 ```
 * std::string to_string();
 ***
 
+## proctected member
+```
+the connected output channel 
+when NULL the channel is not conected 
+```
+* [ess_output_channel*](ess_output_channel) m_pConChannel;
