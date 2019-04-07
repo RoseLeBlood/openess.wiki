@@ -1,4 +1,5 @@
 # OpenESS Input Channel
+_source file: [ess_input_channel.cpp](https://github.com/RoseLeBlood/openess/blob/master/include/ess_input_channel.h)_
 
 ### class ess_input_channel : public [ess_channel](ess_channel)
 
