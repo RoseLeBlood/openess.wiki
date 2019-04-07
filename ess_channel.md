@@ -1,5 +1,5 @@
 # OpenESS Channel 
-_source file: [ess_channel.cpp](https://github.com/RoseLeBlood/openess/blob/master/include/ess_channel.h)_
+_source file: [ess_channel.h](https://github.com/RoseLeBlood/openess/blob/master/include/ess_channel.h)_
 
 ### class ess_channel : [ess_object](ess_object)
 
