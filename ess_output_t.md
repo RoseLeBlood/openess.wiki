@@ -5,6 +5,8 @@ _Header file: [ess.h](https://github.com/RoseLeBlood/openess/blob/master/include
 
 List of using Outputs for [ess_platform](ess_platform) to creating output objects
 
+Module configuration on [config.h](config_h)
+
 ## List
 
 ```
@@ -32,7 +34,7 @@ Platform: esp32
 
 ***
 ```
-UDPLite Output see [config_h](config_h) 
+UDPLite Output see config.h
 
 Platform: all
 ```
@@ -40,7 +42,7 @@ Platform: all
 
 ***
 ```
-TCP Output see [config_h](config_h) 
+TCP Output see config.h
 
 Platform: all
 ```
@@ -48,7 +50,7 @@ Platform: all
 
 ***
 ```
-OpenAL Output see [config_h](config_h) 
+OpenAL Output see config.h
 
 Platform: linux
 ```
@@ -56,7 +58,7 @@ Platform: linux
 
 ***
 ```
-WASAPI Output see [config_h](config_h) 
+WASAPI Output see config.h 
 
 Platform: windows
 ```
@@ -64,7 +66,7 @@ Platform: windows
 
 ***
 ```
-ASIO Output see [config_h](config_h) 
+ASIO Output see config.h 
 
 Platform: windows
 ```
@@ -72,7 +74,7 @@ Platform: windows
 
 ***
 ```
-jackd Output see [config_h](config_h) 
+jackd Output see config.h
 
 Platform: linux
 ```
@@ -88,7 +90,7 @@ Platform: all
 
 ***
 ```
-Wav Writer Output see [config_h](config_h) 
+Wav Writer Output see config.h 
 
 Platform: all
 ```
