@@ -5,7 +5,7 @@
   ### 1.1 channel
   *  [ess_channel](ess_channel)
   *  [ess_input_channel](ess_input_channel)
-  *  ess_output_channel
+  *  [ess_output_channel](ess_output_channel)
 
   ### 1.2 Basic module
   *  ess_module
