@@ -1,4 +1,6 @@
 # OpenESS ess_audio_channel_t
+_source file: [ess.cpp](https://github.com/RoseLeBlood/openess/blob/master/include/ess.h)_
+
 
 ### typedef enum ess_audio_channel { ... } ess_audio_channel_t 
 
