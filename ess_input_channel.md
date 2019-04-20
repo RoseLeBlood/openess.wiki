@@ -3,13 +3,13 @@ _source file: [ess_input_channel.h](https://github.com/RoseLeBlood/openess/blob/
 
 ### class ess_input_channel : public [ess_channel](ess_channel)
 
-The basic channel type for the output module 
+The basic channel type for the output module
 The input channel read from connected [ess_output_channel](ess_output_channel)
 
 ## public constructor
 
 ```
-basic constructor 
+basic constructor
 
 set ess_channel type to ESS_CHANNEL_INPUT
 ```
@@ -28,7 +28,7 @@ set ess_channel type to ESS_CHANNEL_INPUT
 ***
 ```
 name param [in] human readelble name for the channel
-channel param [in] which channel 
+channel param [in] which channel
 
 set ess_channel name to name
 set ess_channel type to ESS_CHANNEL_INPUT
@@ -50,13 +50,12 @@ return !ESS_OK a error
 ```
 read from the the output channel
 
-buffer param [out] the pointer to write the data to
+block param [out] the pointer to write the data to
 offset param [in] the readed offset
-size param [in] length of the buffer
 
 return the readed size - error <0
 ```
-* virtual unsigned int read(int32_t* buffer, unsigned int offset, unsigned int size) ;
+* virtual unsigned int read([ess_audioblock_t](ess_audioblock_t) block, unsigned int offset, unsigned int size) ;
 ***
 ```
 is the channel connected
@@ -73,7 +72,7 @@ return the channel string
 
 ## proctected member
 ```
-the connected output channel 
-when NULL the channel is not conected 
+the connected output channel
+when NULL the channel is not conected
 ```
 * [ess_output_channel*](ess_output_channel) m_pConChannel;

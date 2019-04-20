@@ -28,7 +28,7 @@ set ess_channel type to ESS_CHANNEL_OUTPUT
 
 ```
 name param [in] human readelble name for the channel
-channel param [in] which channel 
+channel param [in] which channel
 
 set ess_channel name to name
 set ess_channel type to ESS_CHANNEL_OUTPUT
@@ -39,18 +39,17 @@ set ess_channel type to ESS_CHANNEL_OUTPUT
 ```
 read from this channel
 
-buffer param [out] the pointer to write the data to
+block param [out] the pointer to write the data to
 offset param [in] the readed offset
-size param [in] length of the buffer
 
 return the readed size - error <0
 ```
-* virtual unsigned int read(int32_t* buffer, unsigned int offset, unsigned int size)
+* virtual unsigned int read([ess_audioblock_t](ess_audioblock_t) block unsigned int offset, unsigned int size)
 
 ***
 
 ```
-get the buffer size 
+get the buffer size
 ```
 * virtual unsigned int get_size()
 

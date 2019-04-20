@@ -2,12 +2,20 @@
 ## 1.0 Generel informations
   * Setting Up Development Environment
     - [PlatformIO](started_platformio)
-  ### 1.1 channel
+    - [config.h](config_h)
+  ### 1.1 types
+  * [ess_audio_channel_format_t](ess_audio_channel_format_t)
+  * [ess_audio_channel_t](ess_audio_channel_t)
+  * [ess_audioblock_t](ess_audioblock_t)
+  * [ess_channel_t](ess_channel_t)
+  * [ess_output_t](ess_output_t)
+
+  ### 1.2 channel
   *  [ess_channel](ess_channel)
   *  [ess_input_channel](ess_input_channel)
   *  [ess_output_channel](ess_output_channel)
 
-  ### 1.2 Basic module
+  ### 1.3 Basic module
   *  ess_module
   *  ess_input_module
   *  ess_output_module

@@ -1,17 +1,17 @@
-# OpenESS Channel 
+# OpenESS Channel
 _source file: [ess_channel.h](https://github.com/RoseLeBlood/openess/blob/master/include/ess_channel.h)_
 
 ### class ess_channel : [ess_object](ess_object)
 
 all openess modules have n inputs channels or / and n outputs channels
-You can connect a input channel with a output channel. 
+You can connect a input channel with a output channel.
 
 The class is abstract you muss override the functions read
 
 ## constructor
 
 ```
-basic constructor with no parameters 
+basic constructor with no parameters
 set ess_object name to "ess_channel"
 ```
 * ess_channel();
@@ -29,7 +29,7 @@ set ess_object name to name
 ```
  name param [in] human readelble name for the channel
  type param [in] type of the channel
- channel param [in] which channel 
+ channel param [in] which channel
 ```
 * ess_channel(std::string name, [ess_channel_t](ess_channel_t) type, [ess_audio_channel_t](ess_audio_channel_t) channel);
 
@@ -53,7 +53,7 @@ return the type of the channel
 ***
 ```
 is the channel a input channel
-return true when channel is a input channel 
+return true when channel is a input channel
 return false the channel is not a input channel
 ```
 * bool is_input();
@@ -61,7 +61,7 @@ return false the channel is not a input channel
 ***
 ```
 is the channel a output channel
-return true when channel is a output channel 
+return true when channel is a output channel
 return false the channel is not a output channel
 ```
 * bool is_output();
@@ -74,14 +74,13 @@ return false the channel is valid
 * bool is_invalid();
 ***
 ```
-read from channel the output object read from input 
+read from channel the output object read from input
 sub class must ovveride this function
 
 buffer param [out] the pointer to write the data to
 offset param [in] the readed offset
-size param [in] length of the buffer
 ```
-* virtual unsigned int read(int32_t* buffer, unsigned int offset, unsigned int size) = 0;
+* virtual unsigned int read([ess_audioblock_t](ess_audioblock_t) block, unsigned int offset) = 0;
 
 ***
 ```
@@ -111,7 +110,7 @@ name param [in] the new type of this channel
 ## protected member
 
 ```
-the channel id 
+the channel id
 ```
 * [ess_audio_channel](ess_audio_channel_t) m_iChannel;
 
@@ -126,7 +125,6 @@ the channel type
 ***
 
 ```
-the using channel mutex 
+the using channel mutex
 ```
 * ess_mutex m_mutex;
-
